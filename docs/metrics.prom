@@ -1,6 +1,6 @@
 # Static Prometheus exposition for GitHub Pages.
 # Generated automatically by scripts/generate_metrics_prom.py.
-# generated_at 2026-12-29T12:00:02Z
+# generated_at 2026-12-29T19:51:18Z
 # Note: Prometheus generates the up{} metric during scraping; it is not defined here.
 
 # HELP codsp_service_info Informacion del servicio CODSP publicada desde GitHub Pages
@@ -9,121 +9,121 @@ codsp_service_info{environment="qas",owner="Cristian Bonelo",project="onboarding
 
 # HELP codsp_operations_total Total de operaciones procesadas
 # TYPE codsp_operations_total counter
-codsp_operations_total{operation_type="document_processing",owner="cristian_bonelo",status="success"} 28466.0
+codsp_operations_total{operation_type="document_processing",owner="cristian_bonelo",status="success"} 28476.0
 codsp_operations_total{operation_type="document_processing",owner="cristian_bonelo",status="error"} 829.0
 
 # HELP codsp_operation_duration_seconds Duracion de operaciones en segundos
 # TYPE codsp_operation_duration_seconds histogram
 codsp_operation_duration_seconds_bucket{operation_type="document_processing",le="0.01"} 0.0
 codsp_operation_duration_seconds_bucket{operation_type="document_processing",le="0.05"} 2344.0
-codsp_operation_duration_seconds_bucket{operation_type="document_processing",le="0.1"} 7617.0
-codsp_operation_duration_seconds_bucket{operation_type="document_processing",le="0.25"} 24608.0
-codsp_operation_duration_seconds_bucket{operation_type="document_processing",le="0.5"} 28709.0
-codsp_operation_duration_seconds_bucket{operation_type="document_processing",le="1.0"} 29295.0
-codsp_operation_duration_seconds_bucket{operation_type="document_processing",le="2.5"} 29295.0
-codsp_operation_duration_seconds_bucket{operation_type="document_processing",le="5.0"} 29295.0
-codsp_operation_duration_seconds_bucket{operation_type="document_processing",le="10.0"} 29295.0
-codsp_operation_duration_seconds_bucket{operation_type="document_processing",le="30.0"} 29295.0
-codsp_operation_duration_seconds_bucket{operation_type="document_processing",le="60.0"} 29295.0
-codsp_operation_duration_seconds_bucket{operation_type="document_processing",le="+Inf"} 29295.0
-codsp_operation_duration_seconds_count{operation_type="document_processing"} 29295.0
-codsp_operation_duration_seconds_sum{operation_type="document_processing"} 5360.985
+codsp_operation_duration_seconds_bucket{operation_type="document_processing",le="0.1"} 7619.0
+codsp_operation_duration_seconds_bucket{operation_type="document_processing",le="0.25"} 24616.0
+codsp_operation_duration_seconds_bucket{operation_type="document_processing",le="0.5"} 28719.0
+codsp_operation_duration_seconds_bucket{operation_type="document_processing",le="1.0"} 29305.0
+codsp_operation_duration_seconds_bucket{operation_type="document_processing",le="2.5"} 29305.0
+codsp_operation_duration_seconds_bucket{operation_type="document_processing",le="5.0"} 29305.0
+codsp_operation_duration_seconds_bucket{operation_type="document_processing",le="10.0"} 29305.0
+codsp_operation_duration_seconds_bucket{operation_type="document_processing",le="30.0"} 29305.0
+codsp_operation_duration_seconds_bucket{operation_type="document_processing",le="60.0"} 29305.0
+codsp_operation_duration_seconds_bucket{operation_type="document_processing",le="+Inf"} 29305.0
+codsp_operation_duration_seconds_count{operation_type="document_processing"} 29305.0
+codsp_operation_duration_seconds_sum{operation_type="document_processing"} 5362.815
 # HELP codsp_operation_duration_seconds Duracion de operaciones en segundos
 # TYPE codsp_operation_duration_seconds histogram
 codsp_operation_duration_seconds_bucket{operation_type="background_reindex",le="0.01"} 0.0
 codsp_operation_duration_seconds_bucket{operation_type="background_reindex",le="0.05"} 0.0
 codsp_operation_duration_seconds_bucket{operation_type="background_reindex",le="0.1"} 428.0
-codsp_operation_duration_seconds_bucket{operation_type="background_reindex",le="0.25"} 4923.0
-codsp_operation_duration_seconds_bucket{operation_type="background_reindex",le="0.5"} 5351.0
-codsp_operation_duration_seconds_bucket{operation_type="background_reindex",le="1.0"} 5351.0
-codsp_operation_duration_seconds_bucket{operation_type="background_reindex",le="2.5"} 5351.0
-codsp_operation_duration_seconds_bucket{operation_type="background_reindex",le="5.0"} 5351.0
-codsp_operation_duration_seconds_bucket{operation_type="background_reindex",le="10.0"} 5351.0
-codsp_operation_duration_seconds_bucket{operation_type="background_reindex",le="30.0"} 5351.0
-codsp_operation_duration_seconds_bucket{operation_type="background_reindex",le="60.0"} 5351.0
-codsp_operation_duration_seconds_bucket{operation_type="background_reindex",le="+Inf"} 5351.0
-codsp_operation_duration_seconds_count{operation_type="background_reindex"} 5351.0
-codsp_operation_duration_seconds_sum{operation_type="background_reindex"} 1220.028
+codsp_operation_duration_seconds_bucket{operation_type="background_reindex",le="0.25"} 4925.0
+codsp_operation_duration_seconds_bucket{operation_type="background_reindex",le="0.5"} 5353.0
+codsp_operation_duration_seconds_bucket{operation_type="background_reindex",le="1.0"} 5353.0
+codsp_operation_duration_seconds_bucket{operation_type="background_reindex",le="2.5"} 5353.0
+codsp_operation_duration_seconds_bucket{operation_type="background_reindex",le="5.0"} 5353.0
+codsp_operation_duration_seconds_bucket{operation_type="background_reindex",le="10.0"} 5353.0
+codsp_operation_duration_seconds_bucket{operation_type="background_reindex",le="30.0"} 5353.0
+codsp_operation_duration_seconds_bucket{operation_type="background_reindex",le="60.0"} 5353.0
+codsp_operation_duration_seconds_bucket{operation_type="background_reindex",le="+Inf"} 5353.0
+codsp_operation_duration_seconds_count{operation_type="background_reindex"} 5353.0
+codsp_operation_duration_seconds_sum{operation_type="background_reindex"} 1220.484
 
 # HELP codsp_documents_processed_total Total de documentos procesados
 # TYPE codsp_documents_processed_total counter
-codsp_documents_processed_total{doc_type="invoice",owner="cristian_bonelo",status="success"} 18218.0
-codsp_documents_processed_total{doc_type="contract",owner="cristian_bonelo",status="success"} 10248.0
+codsp_documents_processed_total{doc_type="invoice",owner="cristian_bonelo",status="success"} 18225.0
+codsp_documents_processed_total{doc_type="contract",owner="cristian_bonelo",status="success"} 10251.0
 codsp_documents_processed_total{doc_type="invoice",owner="cristian_bonelo",status="error"} 414.0
 codsp_documents_processed_total{doc_type="contract",owner="cristian_bonelo",status="error"} 415.0
 
 # HELP codsp_document_size_bytes Tamano de documentos en bytes
 # TYPE codsp_document_size_bytes histogram
 codsp_document_size_bytes_bucket{doc_type="invoice",le="1024.0"} 0.0
-codsp_document_size_bytes_bucket{doc_type="invoice",le="10240.0"} 3279.0
-codsp_document_size_bytes_bucket{doc_type="invoice",le="102400.0"} 16032.0
-codsp_document_size_bytes_bucket{doc_type="invoice",le="1.048576e+06"} 18218.0
-codsp_document_size_bytes_bucket{doc_type="invoice",le="1.048576e+07"} 18218.0
-codsp_document_size_bytes_bucket{doc_type="invoice",le="1.048576e+08"} 18218.0
-codsp_document_size_bytes_bucket{doc_type="invoice",le="+Inf"} 18218.0
-codsp_document_size_bytes_count{doc_type="invoice"} 18218.0
-codsp_document_size_bytes_sum{doc_type="invoice"} 332296320.0
+codsp_document_size_bytes_bucket{doc_type="invoice",le="10240.0"} 3280.0
+codsp_document_size_bytes_bucket{doc_type="invoice",le="102400.0"} 16038.0
+codsp_document_size_bytes_bucket{doc_type="invoice",le="1.048576e+06"} 18225.0
+codsp_document_size_bytes_bucket{doc_type="invoice",le="1.048576e+07"} 18225.0
+codsp_document_size_bytes_bucket{doc_type="invoice",le="1.048576e+08"} 18225.0
+codsp_document_size_bytes_bucket{doc_type="invoice",le="+Inf"} 18225.0
+codsp_document_size_bytes_count{doc_type="invoice"} 18225.0
+codsp_document_size_bytes_sum{doc_type="invoice"} 332424000.0
 # HELP codsp_document_size_bytes Tamano de documentos en bytes
 # TYPE codsp_document_size_bytes histogram
 codsp_document_size_bytes_bucket{doc_type="contract",le="1024.0"} 0.0
 codsp_document_size_bytes_bucket{doc_type="contract",le="10240.0"} 1230.0
-codsp_document_size_bytes_bucket{doc_type="contract",le="102400.0"} 7379.0
-codsp_document_size_bytes_bucket{doc_type="contract",le="1.048576e+06"} 10248.0
-codsp_document_size_bytes_bucket{doc_type="contract",le="1.048576e+07"} 10248.0
-codsp_document_size_bytes_bucket{doc_type="contract",le="1.048576e+08"} 10248.0
-codsp_document_size_bytes_bucket{doc_type="contract",le="+Inf"} 10248.0
-codsp_document_size_bytes_count{doc_type="contract"} 10248.0
-codsp_document_size_bytes_sum{doc_type="contract"} 479606400.0
+codsp_document_size_bytes_bucket{doc_type="contract",le="102400.0"} 7381.0
+codsp_document_size_bytes_bucket{doc_type="contract",le="1.048576e+06"} 10251.0
+codsp_document_size_bytes_bucket{doc_type="contract",le="1.048576e+07"} 10251.0
+codsp_document_size_bytes_bucket{doc_type="contract",le="1.048576e+08"} 10251.0
+codsp_document_size_bytes_bucket{doc_type="contract",le="+Inf"} 10251.0
+codsp_document_size_bytes_count{doc_type="contract"} 10251.0
+codsp_document_size_bytes_sum{doc_type="contract"} 479746800.0
 
 # HELP codsp_external_api_calls_total Total de llamadas a APIs externas
 # TYPE codsp_external_api_calls_total counter
-codsp_external_api_calls_total{endpoint="status",service="payments",status="success"} 8006.0
-codsp_external_api_calls_total{endpoint="register",service="catalog",status="success"} 3114.0
+codsp_external_api_calls_total{endpoint="status",service="payments",status="success"} 8009.0
+codsp_external_api_calls_total{endpoint="register",service="catalog",status="success"} 3115.0
 codsp_external_api_calls_total{endpoint="status",service="payments",status="error"} 173.0
 codsp_external_api_calls_total{endpoint="register",service="catalog",status="error"} 322.0
 
 # HELP codsp_external_api_duration_seconds Duracion de llamadas a APIs externas
 # TYPE codsp_external_api_duration_seconds histogram
 codsp_external_api_duration_seconds_bucket{endpoint="status",service="payments",le="0.1"} 327.0
-codsp_external_api_duration_seconds_bucket{endpoint="status",service="payments",le="0.5"} 6707.0
-codsp_external_api_duration_seconds_bucket{endpoint="status",service="payments",le="1.0"} 7852.0
-codsp_external_api_duration_seconds_bucket{endpoint="status",service="payments",le="2.0"} 8179.0
-codsp_external_api_duration_seconds_bucket{endpoint="status",service="payments",le="5.0"} 8179.0
-codsp_external_api_duration_seconds_bucket{endpoint="status",service="payments",le="10.0"} 8179.0
-codsp_external_api_duration_seconds_bucket{endpoint="status",service="payments",le="30.0"} 8179.0
-codsp_external_api_duration_seconds_bucket{endpoint="status",service="payments",le="+Inf"} 8179.0
-codsp_external_api_duration_seconds_count{endpoint="status",service="payments"} 8179.0
-codsp_external_api_duration_seconds_sum{endpoint="status",service="payments"} 2977.156
+codsp_external_api_duration_seconds_bucket{endpoint="status",service="payments",le="0.5"} 6709.0
+codsp_external_api_duration_seconds_bucket{endpoint="status",service="payments",le="1.0"} 7855.0
+codsp_external_api_duration_seconds_bucket{endpoint="status",service="payments",le="2.0"} 8182.0
+codsp_external_api_duration_seconds_bucket{endpoint="status",service="payments",le="5.0"} 8182.0
+codsp_external_api_duration_seconds_bucket{endpoint="status",service="payments",le="10.0"} 8182.0
+codsp_external_api_duration_seconds_bucket{endpoint="status",service="payments",le="30.0"} 8182.0
+codsp_external_api_duration_seconds_bucket{endpoint="status",service="payments",le="+Inf"} 8182.0
+codsp_external_api_duration_seconds_count{endpoint="status",service="payments"} 8182.0
+codsp_external_api_duration_seconds_sum{endpoint="status",service="payments"} 2978.248
 # HELP codsp_external_api_duration_seconds Duracion de llamadas a APIs externas
 # TYPE codsp_external_api_duration_seconds histogram
 codsp_external_api_duration_seconds_bucket{endpoint="register",service="catalog",le="0.1"} 69.0
 codsp_external_api_duration_seconds_bucket{endpoint="register",service="catalog",le="0.5"} 2543.0
-codsp_external_api_duration_seconds_bucket{endpoint="register",service="catalog",le="1.0"} 3230.0
-codsp_external_api_duration_seconds_bucket{endpoint="register",service="catalog",le="2.0"} 3436.0
-codsp_external_api_duration_seconds_bucket{endpoint="register",service="catalog",le="5.0"} 3436.0
-codsp_external_api_duration_seconds_bucket{endpoint="register",service="catalog",le="10.0"} 3436.0
-codsp_external_api_duration_seconds_bucket{endpoint="register",service="catalog",le="30.0"} 3436.0
-codsp_external_api_duration_seconds_bucket{endpoint="register",service="catalog",le="+Inf"} 3436.0
-codsp_external_api_duration_seconds_count{endpoint="register",service="catalog"} 3436.0
-codsp_external_api_duration_seconds_sum{endpoint="register",service="catalog"} 2133.756
+codsp_external_api_duration_seconds_bucket{endpoint="register",service="catalog",le="1.0"} 3231.0
+codsp_external_api_duration_seconds_bucket{endpoint="register",service="catalog",le="2.0"} 3437.0
+codsp_external_api_duration_seconds_bucket{endpoint="register",service="catalog",le="5.0"} 3437.0
+codsp_external_api_duration_seconds_bucket{endpoint="register",service="catalog",le="10.0"} 3437.0
+codsp_external_api_duration_seconds_bucket{endpoint="register",service="catalog",le="30.0"} 3437.0
+codsp_external_api_duration_seconds_bucket{endpoint="register",service="catalog",le="+Inf"} 3437.0
+codsp_external_api_duration_seconds_count{endpoint="register",service="catalog"} 3437.0
+codsp_external_api_duration_seconds_sum{endpoint="register",service="catalog"} 2134.377
 
 # HELP codsp_queue_tasks_total Total de tareas en cola procesadas
 # TYPE codsp_queue_tasks_total counter
-codsp_queue_tasks_total{status="success",task_type="reindex"} 3458.0
-codsp_queue_tasks_total{status="success",task_type="sync"} 1482.0
+codsp_queue_tasks_total{status="success",task_type="reindex"} 3459.0
+codsp_queue_tasks_total{status="success",task_type="sync"} 1483.0
 codsp_queue_tasks_total{status="error",task_type="reindex"} 206.0
 codsp_queue_tasks_total{status="error",task_type="sync"} 205.0
 
 # HELP codsp_active_tasks Tareas activas actualmente
 # TYPE codsp_active_tasks gauge
-codsp_active_tasks 0.0
+codsp_active_tasks 1.0
 
 # HELP codsp_ai_executions_total Total de ejecuciones de IA/agentes
 # TYPE codsp_ai_executions_total counter
 codsp_ai_executions_total{agent_type="summarizer",status="success"} 2482.0
-codsp_ai_executions_total{agent_type="classifier",status="success"} 1222.0
+codsp_ai_executions_total{agent_type="classifier",status="success"} 1223.0
 codsp_ai_executions_total{agent_type="summarizer",status="error"} 88.0
-codsp_ai_executions_total{agent_type="classifier",status="error"} 264.0
+codsp_ai_executions_total{agent_type="classifier",status="error"} 265.0
 
 # HELP codsp_ai_execution_duration_seconds Duracion de ejecuciones de IA
 # TYPE codsp_ai_execution_duration_seconds histogram
@@ -139,83 +139,83 @@ codsp_ai_execution_duration_seconds_count{agent_type="summarizer"} 2570.0
 codsp_ai_execution_duration_seconds_sum{agent_type="summarizer"} 3186.8
 # HELP codsp_ai_execution_duration_seconds Duracion de ejecuciones de IA
 # TYPE codsp_ai_execution_duration_seconds histogram
-codsp_ai_execution_duration_seconds_bucket{agent_type="classifier",le="1.0"} 267.0
-codsp_ai_execution_duration_seconds_bucket{agent_type="classifier",le="5.0"} 1427.0
-codsp_ai_execution_duration_seconds_bucket{agent_type="classifier",le="10.0"} 1486.0
-codsp_ai_execution_duration_seconds_bucket{agent_type="classifier",le="30.0"} 1486.0
-codsp_ai_execution_duration_seconds_bucket{agent_type="classifier",le="60.0"} 1486.0
-codsp_ai_execution_duration_seconds_bucket{agent_type="classifier",le="120.0"} 1486.0
-codsp_ai_execution_duration_seconds_bucket{agent_type="classifier",le="300.0"} 1486.0
-codsp_ai_execution_duration_seconds_bucket{agent_type="classifier",le="+Inf"} 1486.0
-codsp_ai_execution_duration_seconds_count{agent_type="classifier"} 1486.0
-codsp_ai_execution_duration_seconds_sum{agent_type="classifier"} 1277.96
+codsp_ai_execution_duration_seconds_bucket{agent_type="classifier",le="1.0"} 268.0
+codsp_ai_execution_duration_seconds_bucket{agent_type="classifier",le="5.0"} 1428.0
+codsp_ai_execution_duration_seconds_bucket{agent_type="classifier",le="10.0"} 1488.0
+codsp_ai_execution_duration_seconds_bucket{agent_type="classifier",le="30.0"} 1488.0
+codsp_ai_execution_duration_seconds_bucket{agent_type="classifier",le="60.0"} 1488.0
+codsp_ai_execution_duration_seconds_bucket{agent_type="classifier",le="120.0"} 1488.0
+codsp_ai_execution_duration_seconds_bucket{agent_type="classifier",le="300.0"} 1488.0
+codsp_ai_execution_duration_seconds_bucket{agent_type="classifier",le="+Inf"} 1488.0
+codsp_ai_execution_duration_seconds_count{agent_type="classifier"} 1488.0
+codsp_ai_execution_duration_seconds_sum{agent_type="classifier"} 1279.68
 
 # HELP http_requests_total Total number of requests by method, status and handler.
 # TYPE http_requests_total counter
-http_requests_total{handler="/documents/process",method="POST",status="2xx"} 28466.0
+http_requests_total{handler="/documents/process",method="POST",status="2xx"} 28476.0
 http_requests_total{handler="/documents/process",method="POST",status="5xx"} 829.0
-http_requests_total{handler="/external/call/{service}/{endpoint}",method="GET",status="2xx"} 11615.0
-http_requests_total{handler="/background/task",method="POST",status="2xx"} 5351.0
-http_requests_total{handler="/ai/execute",method="POST",status="2xx"} 4056.0
-http_requests_total{handler="/batch/operations",method="POST",status="2xx"} 7389.0
+http_requests_total{handler="/external/call/{service}/{endpoint}",method="GET",status="2xx"} 11619.0
+http_requests_total{handler="/background/task",method="POST",status="2xx"} 5353.0
+http_requests_total{handler="/ai/execute",method="POST",status="2xx"} 4058.0
+http_requests_total{handler="/batch/operations",method="POST",status="2xx"} 7392.0
 
 # HELP http_request_duration_seconds Latency by handler for GitHub Pages static metrics
 # TYPE http_request_duration_seconds histogram
 http_request_duration_seconds_bucket{handler="/documents/process",method="POST",le="0.05"} 1172.0
-http_request_duration_seconds_bucket{handler="/documents/process",method="POST",le="0.1"} 6445.0
-http_request_duration_seconds_bucket{handler="/documents/process",method="POST",le="0.25"} 26366.0
-http_request_duration_seconds_bucket{handler="/documents/process",method="POST",le="0.5"} 29295.0
-http_request_duration_seconds_bucket{handler="/documents/process",method="POST",le="1.0"} 29295.0
-http_request_duration_seconds_bucket{handler="/documents/process",method="POST",le="2.5"} 29295.0
-http_request_duration_seconds_bucket{handler="/documents/process",method="POST",le="5.0"} 29295.0
-http_request_duration_seconds_bucket{handler="/documents/process",method="POST",le="+Inf"} 29295.0
-http_request_duration_seconds_count{handler="/documents/process",method="POST"} 29295.0
-http_request_duration_seconds_sum{handler="/documents/process",method="POST"} 5595.345
+http_request_duration_seconds_bucket{handler="/documents/process",method="POST",le="0.1"} 6447.0
+http_request_duration_seconds_bucket{handler="/documents/process",method="POST",le="0.25"} 26374.0
+http_request_duration_seconds_bucket{handler="/documents/process",method="POST",le="0.5"} 29305.0
+http_request_duration_seconds_bucket{handler="/documents/process",method="POST",le="1.0"} 29305.0
+http_request_duration_seconds_bucket{handler="/documents/process",method="POST",le="2.5"} 29305.0
+http_request_duration_seconds_bucket{handler="/documents/process",method="POST",le="5.0"} 29305.0
+http_request_duration_seconds_bucket{handler="/documents/process",method="POST",le="+Inf"} 29305.0
+http_request_duration_seconds_count{handler="/documents/process",method="POST"} 29305.0
+http_request_duration_seconds_sum{handler="/documents/process",method="POST"} 5597.255
 # HELP http_request_duration_seconds Latency by handler for GitHub Pages static metrics
 # TYPE http_request_duration_seconds histogram
 http_request_duration_seconds_bucket{handler="/external/call/{service}/{endpoint}",method="GET",le="0.05"} 232.0
-http_request_duration_seconds_bucket{handler="/external/call/{service}/{endpoint}",method="GET",le="0.1"} 929.0
-http_request_duration_seconds_bucket{handler="/external/call/{service}/{endpoint}",method="GET",le="0.25"} 3949.0
-http_request_duration_seconds_bucket{handler="/external/call/{service}/{endpoint}",method="GET",le="0.5"} 9989.0
-http_request_duration_seconds_bucket{handler="/external/call/{service}/{endpoint}",method="GET",le="1.0"} 11615.0
-http_request_duration_seconds_bucket{handler="/external/call/{service}/{endpoint}",method="GET",le="2.5"} 11615.0
-http_request_duration_seconds_bucket{handler="/external/call/{service}/{endpoint}",method="GET",le="5.0"} 11615.0
-http_request_duration_seconds_bucket{handler="/external/call/{service}/{endpoint}",method="GET",le="+Inf"} 11615.0
-http_request_duration_seconds_count{handler="/external/call/{service}/{endpoint}",method="GET"} 11615.0
-http_request_duration_seconds_sum{handler="/external/call/{service}/{endpoint}",method="GET"} 5087.37
+http_request_duration_seconds_bucket{handler="/external/call/{service}/{endpoint}",method="GET",le="0.1"} 930.0
+http_request_duration_seconds_bucket{handler="/external/call/{service}/{endpoint}",method="GET",le="0.25"} 3950.0
+http_request_duration_seconds_bucket{handler="/external/call/{service}/{endpoint}",method="GET",le="0.5"} 9992.0
+http_request_duration_seconds_bucket{handler="/external/call/{service}/{endpoint}",method="GET",le="1.0"} 11619.0
+http_request_duration_seconds_bucket{handler="/external/call/{service}/{endpoint}",method="GET",le="2.5"} 11619.0
+http_request_duration_seconds_bucket{handler="/external/call/{service}/{endpoint}",method="GET",le="5.0"} 11619.0
+http_request_duration_seconds_bucket{handler="/external/call/{service}/{endpoint}",method="GET",le="+Inf"} 11619.0
+http_request_duration_seconds_count{handler="/external/call/{service}/{endpoint}",method="GET"} 11619.0
+http_request_duration_seconds_sum{handler="/external/call/{service}/{endpoint}",method="GET"} 5089.122
 # HELP http_request_duration_seconds Latency by handler for GitHub Pages static metrics
 # TYPE http_request_duration_seconds histogram
 http_request_duration_seconds_bucket{handler="/background/task",method="POST",le="0.05"} 0.0
 http_request_duration_seconds_bucket{handler="/background/task",method="POST",le="0.1"} 0.0
 http_request_duration_seconds_bucket{handler="/background/task",method="POST",le="0.25"} 428.0
-http_request_duration_seconds_bucket{handler="/background/task",method="POST",le="0.5"} 4923.0
-http_request_duration_seconds_bucket{handler="/background/task",method="POST",le="1.0"} 5351.0
-http_request_duration_seconds_bucket{handler="/background/task",method="POST",le="2.5"} 5351.0
-http_request_duration_seconds_bucket{handler="/background/task",method="POST",le="5.0"} 5351.0
-http_request_duration_seconds_bucket{handler="/background/task",method="POST",le="+Inf"} 5351.0
-http_request_duration_seconds_count{handler="/background/task",method="POST"} 5351.0
-http_request_duration_seconds_sum{handler="/background/task",method="POST"} 1225.379
+http_request_duration_seconds_bucket{handler="/background/task",method="POST",le="0.5"} 4925.0
+http_request_duration_seconds_bucket{handler="/background/task",method="POST",le="1.0"} 5353.0
+http_request_duration_seconds_bucket{handler="/background/task",method="POST",le="2.5"} 5353.0
+http_request_duration_seconds_bucket{handler="/background/task",method="POST",le="5.0"} 5353.0
+http_request_duration_seconds_bucket{handler="/background/task",method="POST",le="+Inf"} 5353.0
+http_request_duration_seconds_count{handler="/background/task",method="POST"} 5353.0
+http_request_duration_seconds_sum{handler="/background/task",method="POST"} 1225.837
 # HELP http_request_duration_seconds Latency by handler for GitHub Pages static metrics
 # TYPE http_request_duration_seconds histogram
 http_request_duration_seconds_bucket{handler="/ai/execute",method="POST",le="0.05"} 0.0
 http_request_duration_seconds_bucket{handler="/ai/execute",method="POST",le="0.1"} 81.0
 http_request_duration_seconds_bucket{handler="/ai/execute",method="POST",le="0.25"} 487.0
 http_request_duration_seconds_bucket{handler="/ai/execute",method="POST",le="0.5"} 1704.0
-http_request_duration_seconds_bucket{handler="/ai/execute",method="POST",le="1.0"} 4056.0
-http_request_duration_seconds_bucket{handler="/ai/execute",method="POST",le="2.5"} 4056.0
-http_request_duration_seconds_bucket{handler="/ai/execute",method="POST",le="5.0"} 4056.0
-http_request_duration_seconds_bucket{handler="/ai/execute",method="POST",le="+Inf"} 4056.0
-http_request_duration_seconds_count{handler="/ai/execute",method="POST"} 4056.0
-http_request_duration_seconds_sum{handler="/ai/execute",method="POST"} 3788.304
+http_request_duration_seconds_bucket{handler="/ai/execute",method="POST",le="1.0"} 4058.0
+http_request_duration_seconds_bucket{handler="/ai/execute",method="POST",le="2.5"} 4058.0
+http_request_duration_seconds_bucket{handler="/ai/execute",method="POST",le="5.0"} 4058.0
+http_request_duration_seconds_bucket{handler="/ai/execute",method="POST",le="+Inf"} 4058.0
+http_request_duration_seconds_count{handler="/ai/execute",method="POST"} 4058.0
+http_request_duration_seconds_sum{handler="/ai/execute",method="POST"} 3790.172
 # HELP http_request_duration_seconds Latency by handler for GitHub Pages static metrics
 # TYPE http_request_duration_seconds histogram
 http_request_duration_seconds_bucket{handler="/batch/operations",method="POST",le="0.05"} 0.0
 http_request_duration_seconds_bucket{handler="/batch/operations",method="POST",le="0.1"} 0.0
-http_request_duration_seconds_bucket{handler="/batch/operations",method="POST",le="0.25"} 443.0
-http_request_duration_seconds_bucket{handler="/batch/operations",method="POST",le="0.5"} 2808.0
-http_request_duration_seconds_bucket{handler="/batch/operations",method="POST",le="1.0"} 6207.0
-http_request_duration_seconds_bucket{handler="/batch/operations",method="POST",le="2.5"} 7389.0
-http_request_duration_seconds_bucket{handler="/batch/operations",method="POST",le="5.0"} 7389.0
-http_request_duration_seconds_bucket{handler="/batch/operations",method="POST",le="+Inf"} 7389.0
-http_request_duration_seconds_count{handler="/batch/operations",method="POST"} 7389.0
-http_request_duration_seconds_sum{handler="/batch/operations",method="POST"} 5268.357
+http_request_duration_seconds_bucket{handler="/batch/operations",method="POST",le="0.25"} 444.0
+http_request_duration_seconds_bucket{handler="/batch/operations",method="POST",le="0.5"} 2809.0
+http_request_duration_seconds_bucket{handler="/batch/operations",method="POST",le="1.0"} 6209.0
+http_request_duration_seconds_bucket{handler="/batch/operations",method="POST",le="2.5"} 7392.0
+http_request_duration_seconds_bucket{handler="/batch/operations",method="POST",le="5.0"} 7392.0
+http_request_duration_seconds_bucket{handler="/batch/operations",method="POST",le="+Inf"} 7392.0
+http_request_duration_seconds_count{handler="/batch/operations",method="POST"} 7392.0
+http_request_duration_seconds_sum{handler="/batch/operations",method="POST"} 5270.496
